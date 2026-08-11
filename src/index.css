@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-paper: #F5F6FA;
+  --color-paper-alt: #ECEEF5;
+  --color-card: #FFFFFF;
+  --color-ink: #14171F;
+  --color-ink-soft: #565B6B;
+  --color-line: #D8DCE6;
+  --color-dev-soft: #E7EDFC;
+  --color-mentor-soft: #FBEFDE;
+  --color-gold-soft: #FBF3D9;
+  --shadow-card: 0 20px 45px rgba(20, 23, 31, 0.08);
+  color-scheme: light;
+}
+
+.dark {
+  --color-paper: #0A0C11;
+  --color-paper-alt: #12151C;
+  --color-card: #171A22;
+  --color-ink: #F3F4F8;
+  --color-ink-soft: #98A0B4;
+  --color-line: #2A2E3A;
+  --color-dev-soft: rgba(58, 120, 245, 0.16);
+  --color-mentor-soft: rgba(224, 148, 63, 0.16);
+  --color-gold-soft: rgba(216, 163, 45, 0.14);
+  --shadow-card: 0 20px 45px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  transition: background-color 0.4s ease;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Cairo', sans-serif;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+html[dir="rtl"] body {
+  font-family: 'Cairo', 'Tajawal', sans-serif;
+}
+
+html[dir="rtl"] .font-mono {
+  font-family: 'Cairo', 'JetBrains Mono', monospace;
+  letter-spacing: 0;
+}
+
+::selection {
+  background: #2158D6;
+  color: #fff;
+}
+
+.badge-hole {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 46px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--color-paper);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+  transition: background-color 0.4s ease;
+}
+
+.perforation {
+  background-image: radial-gradient(circle, var(--color-paper) 2.2px, transparent 2.3px);
+  background-size: 14px 14px;
+  background-position: center;
+  height: 10px;
+  transition: background-image 0.4s ease;
+}
+
+.scanline {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(33, 88, 214, 0.06) 50%,
+    transparent 100%
+  );
+}
+
+.bg-mesh {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-mesh span {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(70px);
+  opacity: 0.35;
+}
+
+.gradient-text {
+  background-image: linear-gradient(90deg, #2158D6, #C97A1F, #B8860B, #2158D6);
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-ring {
+  position: relative;
+}
+
+.gold-ring::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: inherit;
+  padding: 2px;
+  background: linear-gradient(135deg, #B8860B, #F3D882, #C97A1F, #B8860B);
+  background-size: 260% 260%;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: shimmer 4s linear infinite;
+}
+
+.noise-dots {
+  background-image: radial-gradient(circle, rgba(20,23,31,0.06) 1px, transparent 1.4px);
+  background-size: 18px 18px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid #2158D6;
+  outline-offset: 2px;
+}
