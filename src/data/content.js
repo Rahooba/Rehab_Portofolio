@@ -57,6 +57,17 @@ export const content = {
           "Elevated student success rates to 95% through hands-on mentorship",
         ],
       },
+       {
+        role: "Certified Engineer & Python Course Instructor",
+        org: "Technology Center",
+        date: "2026",
+        mode: "mentor",
+        points: [
+          "Certified engineer at the Technology Center",
+          "Design and deliver a hands-on Python programming course",
+          "Guide learners from fundamentals to practical problem-solving",
+        ],
+      },
     ],
     achievements: [
       {
@@ -81,6 +92,13 @@ export const content = {
         desc: "Deployed system actively used by real students at WE Schools, generating live statistics and results across four learning models.",
         icon: "rocket",
       },
+       {
+        title: "Live in Production — School League",
+        org: "School Tournament System",
+        date: "2026",
+        desc: "Deployed system actively used by the school to run its sports league — teams, fixtures, live results, standings and player stats across football and volleyball.",
+        icon: "rocket",
+      },
       {
         title: "95% Student Success Rate",
         org: "WE School for Applied Technology",
@@ -90,6 +108,15 @@ export const content = {
       },
     ],
     projects: [
+       {
+        title: "School Tournament System (Next.js)",
+        stack: "Next.js · Supabase · Full Stack",
+        status: "Live · Deployed",
+        desc: "League platform for school football and volleyball — teams, fixtures, live results, auto-calculated standings, player stats, best-player awards and the final — with a secured admin dashboard. Deployed and actively used by the school.",
+        mode: "dev",
+        featured: true,
+        link: "https://github.com/Rahooba/school-tournament",
+      },
       {
         title: "Next School OS",
         stack: "Next.js · Full Stack",
@@ -127,7 +154,7 @@ export const content = {
         link: "https://github.com/Rahooba/RMS_System_Django",
       },
       {
-        title: "School Tournament System",
+        title: "School Tournament System (PHP)",
         stack: "PHP · Full Stack",
         status: "",
         desc: "Complete system managing a school's sports tournament in full detail — teams, fixtures and results.",
@@ -161,7 +188,6 @@ export const content = {
       {
         title: "Hotel Booking System",
         stack: "React · Front-End",
-        status: "Live · Deployed",
         desc: "Hotel management system with room booking based on live availability.",
         mode: "dev",
         link: "https://github.com/Rahooba/Hotel-project",
@@ -177,6 +203,7 @@ export const content = {
       "Web Development — ITI, Assiut (2023)",
       "Machine Learning — Coursera (2023)",
       "React — Udemy (2023)",
+      "Certified Engineer — Technology Center (2026)",
     ],
     contact: {
       location: "Assiut, Egypt",
@@ -232,7 +259,7 @@ export const content = {
         ],
       },
       {
-        role: "مهندسة برمجيات أول — قسم البرمجة",
+        role: "مهندسة برمجيات — قسم البرمجة",
         org: "أكاديمية ناس · الجهة المسؤولة عن مناهج مدارس WE للتكنولوجيا التطبيقية",
         date: "أغسطس 2023 — حتى الآن",
         mode: "mentor",
@@ -243,6 +270,17 @@ export const content = {
           "إجراء مقابلات وتقييم المهندسين الجدد المتقدمين لمدارس WE",
           "تصميم وتحديث المناهج الرسمية المُدرَّسة في مدارس WE للتكنولوجيا التطبيقية",
           "رفع نسبة نجاح الطلاب إلى 95% من خلال التوجيه العملي المباشر",
+        ],
+      },
+      {
+        role: "مهندسة معتمدة ومدرّبة كورس بايثون",
+        org: "المركز التكنولوجي",
+        date: "2026",
+        mode: "mentor",
+        points: [
+          "مهندسة معتمدة في المركز التكنولوجي",
+          "تصميم وتقديم كورس برمجة بلغة بايثون بشكل عملي",
+          "توجيه المتعلمين من الأساسيات حتى حل المشكلات عمليًا",
         ],
       },
     ],
@@ -269,6 +307,13 @@ export const content = {
         desc: "نظام منشور يستخدمه طلاب حقيقيون في مدارس WE، ويُنتج إحصائيات ونتائج مباشرة عبر أربعة نماذج تعليمية.",
         icon: "rocket",
       },
+            {
+        title: "قيد التشغيل الفعلي — دوري المدرسة",
+        org: "نظام الدوري الرياضي المدرسي",
+        date: "2026",
+        desc: "نظام منشور تستخدمه المدرسة فعليًا لإدارة دوري رياضي كامل — الفرق والمباريات والنتائج المباشرة والترتيب وإحصائيات اللاعبين في كرة القدم والكرة الطائرة.",
+        icon: "rocket",
+      },
       {
         title: "نسبة نجاح الطلاب 95%",
         org: "مدرسة WE للتكنولوجيا التطبيقية",
@@ -278,6 +323,15 @@ export const content = {
       },
     ],
     projects: [
+       {
+        title: "نظام دوري المدرسة (Next.js)",
+        stack: "Next.js · Supabase · Full Stack",
+        status: "منشور · قيد التشغيل",
+        desc: "منصة لإدارة دوري المدرسة في كرة القدم والكرة الطائرة — الفرق والمباريات والنتائج المباشرة والترتيب المحسوب تلقائيًا وإحصائيات اللاعبين وأفضل لاعب والنهائي — مع لوحة تحكم محمية للمنظّم. منشورة وتستخدمها المدرسة فعليًا.",
+        mode: "dev",
+        featured: true,
+        link: "https://github.com/Rahooba/school-tournament",
+      },
       {
         title: "Next School OS",
         stack: "Next.js · Full Stack",
@@ -315,7 +369,7 @@ export const content = {
         link: "https://github.com/Rahooba/RMS_System_Django",
       },
       {
-        title: "نظام دوري رياضي مدرسي",
+        title: "نظام دوري رياضي مدرسي (PHP)",
         stack: "PHP · Full Stack",
         status: "",
         desc: "نظام متكامل لإدارة دوري رياضي مدرسي بكل تفاصيله — الفرق والمباريات والنتائج.",
@@ -349,7 +403,6 @@ export const content = {
       {
         title: "نظام حجز الفنادق",
         stack: "React · Front-End",
-        status: "منشور · قيد التشغيل",
         desc: "نظام لإدارة الفنادق يتيح حجز الغرف بناءً على التوافر الفعلي.",
         mode: "dev",
         link: "https://github.com/Rahooba/Hotel-project",
@@ -365,6 +418,7 @@ export const content = {
       "تطوير الويب — معهد تكنولوجيا المعلومات (ITI)، أسيوط (2023)",
       "تعلم الآلة — Coursera (2023)",
       "React — Udemy (2023)",
+      "مهندسة معتمدة — المركز التكنولوجي (2026)",
     ],
     contact: {
       location: "أسيوط، مصر",
