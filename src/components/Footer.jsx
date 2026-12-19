@@ -8,21 +8,28 @@ export default function Footer() {
   const t = ui[lang];
 
   return (
-    <footer className="px-6 md:px-12 py-10" style={{ borderTop: "1px solid var(--color-line)" }}>
+    <footer className="px-5 sm:px-8 py-10 border-t border-line">
       <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p className="font-mono text-xs text-inkSoft">
-          © {new Date().getFullYear()} {contactInfo.name} — {t.footer.builtWith}
+        <p className="text-[13px] text-inkSoft">
+          © {new Date().getFullYear()} {contactInfo.name}
         </p>
-        <div className="flex gap-4 text-inkSoft">
-          <a href={`mailto:${contactInfo.email}`} aria-label={t.footer.emailAria} className="hover:text-ink transition-colors">
-            <Mail size={16} />
-          </a>
-          <a href={contactInfo.github} target="_blank" rel="noreferrer" aria-label={t.footer.githubAria} className="hover:text-ink transition-colors">
-            <Github size={16} />
-          </a>
-          <a href={contactInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label={t.footer.linkedinAria} className="hover:text-ink transition-colors">
-            <Linkedin size={16} />
-          </a>
+        <div className="flex gap-2 text-inkSoft">
+          {[
+            { href: `mailto:${contactInfo.email}`, label: t.footer.emailAria, Icon: Mail },
+            { href: contactInfo.github, label: t.footer.githubAria, Icon: Github },
+            { href: contactInfo.linkedin, label: t.footer.linkedinAria, Icon: Linkedin },
+          ].map(({ href, label, Icon }) => (
+            <a
+              key={label}
+              href={href}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel="noreferrer"
+              aria-label={label}
+              className="w-9 h-9 rounded-full flex items-center justify-center hover:bg-paperAlt hover:text-ink transition-colors"
+            >
+              <Icon size={17} />
+            </a>
+          ))}
         </div>
       </div>
     </footer>

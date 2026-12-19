@@ -1,9 +1,9 @@
 import React from "react";
-import { motion } from "framer-motion";
 import { GraduationCap, Award } from "lucide-react";
 import { useMode } from "../context/ModeContext";
 import { useLanguage } from "../context/LanguageContext";
 import { content, ui } from "../data/content";
+import SpotlightCard from "./SpotlightCard";
 
 export default function Education() {
   const { theme } = useMode();
@@ -11,43 +11,43 @@ export default function Education() {
   const c = content[lang];
   const t = ui[lang];
 
-  return (
-    <section className="px-6 md:px-12 py-14 max-w-6xl mx-auto grid md:grid-cols-2 gap-6">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.4 }}
-        transition={{ duration: 0.45 }}
-        className="rounded-2xl p-6 bg-card"
-        style={{ border: "1px solid var(--color-line)" }}
-      >
-        <div className="flex items-center gap-2 mb-4">
-          <GraduationCap size={18} style={{ color: theme.accent }} />
-          <h3 className="font-display font-semibold text-lg">{t.education.title}</h3>
-        </div>
-        <p className="font-medium text-sm">{c.education.degree}</p>
-        <p className="text-sm mb-2 text-inkSoft">{c.education.school} · {c.education.date}</p>
-        <p className="text-xs text-inkSoft">{c.education.notes}</p>
-      </motion.div>
+  const common = {
+    initial: { opacity: 0, y: 24 },
+    whileInView: { opacity: 1, y: 0 },
+    viewport: { once: true, amount: 0.3 },
+    className: "p-7 md:p-8",
+  };
 
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.4 }}
-        transition={{ duration: 0.45, delay: 0.1 }}
-        className="rounded-2xl p-6 bg-card"
-        style={{ border: "1px solid var(--color-line)" }}
-      >
-        <div className="flex items-center gap-2 mb-4">
-          <Award size={18} style={{ color: theme.accent }} />
-          <h3 className="font-display font-semibold text-lg">{t.education.certTitle}</h3>
+  return (
+    <section className="px-5 sm:px-8 py-10 md:py-16 max-w-6xl mx-auto grid md:grid-cols-2 gap-5">
+      <SpotlightCard {...common} transition={{ duration: 0.5 }}>
+        <div className="flex items-center gap-3 mb-5">
+          <span className="w-11 h-11 rounded-2xl flex items-center justify-center" style={{ background: theme.accentSoft, color: theme.accent }}>
+            <GraduationCap size={21} />
+          </span>
+          <h3 className="font-display font-semibold text-2xl tracking-tight">{t.education.title}</h3>
         </div>
-        <ul className="space-y-1.5 text-sm text-inkSoft">
+        <p className="font-semibold text-[15px] mb-1">{c.education.degree}</p>
+        <p className="text-sm mb-3 text-inkSoft">{c.education.school} · {c.education.date}</p>
+        <p className="text-[13px] text-inkSoft">{c.education.notes}</p>
+      </SpotlightCard>
+
+      <SpotlightCard {...common} transition={{ duration: 0.5, delay: 0.1 }}>
+        <div className="flex items-center gap-3 mb-5">
+          <span className="w-11 h-11 rounded-2xl flex items-center justify-center" style={{ background: theme.accentSoft, color: theme.accent }}>
+            <Award size={21} />
+          </span>
+          <h3 className="font-display font-semibold text-2xl tracking-tight">{t.education.certTitle}</h3>
+        </div>
+        <ul className="space-y-2.5 text-[14.5px] text-inkSoft">
           {c.certifications.map((cert) => (
-            <li key={cert}>{cert}</li>
+            <li key={cert} className="flex gap-3">
+              <span className="mt-2 w-1.5 h-1.5 rounded-full flex-shrink-0" style={{ background: theme.accent }} />
+              {cert}
+            </li>
           ))}
         </ul>
-      </motion.div>
+      </SpotlightCard>
     </section>
   );
 }

@@ -11,11 +11,11 @@ export const content = {
     ],
     skillsMentor: [
       "Curriculum Design — WE Schools", "National Exam Authoring", "Technical Interviewing",
-      "Republic-Wide Engineer Training", "Technical Code Reviews", "Career Coaching",
+      "Republic-Wide Engineer Training", "Technical Code Reviews", "Python Course Instruction", "Career Coaching",
       "Public Speaking", "Program Leadership", "Team Facilitation", "Workshop Delivery",
     ],
     stats: [
-      { value: "9+", label: "Projects Shipped" },
+      { value: "12+", label: "Projects Shipped" },
       { value: "Top 10", label: "Engineers — Republic-Wide" },
       { value: "95%", label: "Student Success Rate" },
       { value: "500+", label: "Users Served in Production" },
@@ -30,6 +30,7 @@ export const content = {
           "Own the full development lifecycle from requirements to deployment",
           "Architect scalable apps with React, Next.js, Laravel, Django and .NET",
           "100% client satisfaction across delivered engagements",
+          "Mentor junior developers on front-end and back-end best practices",
         ],
       },
       {
@@ -65,7 +66,7 @@ export const content = {
         points: [
           "Certified engineer at the Technology Center",
           "Design and deliver a hands-on Python programming course",
-          "Guide learners from fundamentals to practical problem-solving",
+          "Guide learners from fundamentals to practical problem-solving through exercises, projects and personalized feedback",
         ],
       },
     ],
@@ -91,6 +92,13 @@ export const content = {
         date: "2025 — 2026",
         desc: "Deployed system actively used by real students at WE Schools, generating live statistics and results across four learning models.",
         icon: "rocket",
+      },
+      {
+        title: "Certified Engineer",
+        org: "Technology Center",
+        date: "2026",
+        desc: "Certified as an engineer at the Technology Center, where I design and deliver a hands-on Python course — taking learners from fundamentals to practical problem-solving.",
+        icon: "award",
       },
        {
         title: "Live in Production — School League",
@@ -192,6 +200,34 @@ export const content = {
         mode: "dev",
         link: "https://github.com/Rahooba/Hotel-project",
       },
+      {
+        title: "School Management System",
+        stack: "React · Next.js",
+        status: "",
+        desc: "Complete school management platform covering student records, courses and administrative workflows — responsive, modern interface with a clean architecture built to scale.",
+        mode: "dev",
+      },
+      {
+        title: "Enterprise Web System",
+        stack: ".NET · Full Stack",
+        status: "",
+        desc: "Full-stack application with authentication, data visualization and reporting — praised for clean, scalable code.",
+        mode: "dev",
+      },
+      {
+        title: "Business Solution — REST APIs",
+        stack: "Django · REST APIs",
+        status: "",
+        desc: "Full CRUD operations and robust RESTful APIs serving 500+ active users with reliable performance.",
+        mode: "dev",
+      },
+      {
+        title: "E-Commerce Store & News CMS",
+        stack: "PHP · Full Stack",
+        status: "",
+        desc: "Secure online store with product catalog, authentication and cart — plus a CMS for editorial content workflows.",
+        mode: "dev",
+      },
     ],
     education: {
       degree: "Bachelor of Computer Information Science (CS Department)",
@@ -226,11 +262,11 @@ export const content = {
     ],
     skillsMentor: [
       "تصميم المناهج — مدارس WE", "إعداد الامتحانات القومية", "إجراء المقابلات التقنية",
-      "تدريب المهندسين على مستوى الجمهورية", "مراجعة الأكواد التقنية", "التوجيه المهني",
+      "تدريب المهندسين على مستوى الجمهورية", "مراجعة الأكواد التقنية", "تدريس كورس بايثون", "التوجيه المهني",
       "التحدث أمام الجمهور", "قيادة البرامج", "تيسير عمل الفريق", "تقديم ورش العمل",
     ],
     stats: [
-      { value: "+9", label: "مشاريع تم تسليمها" },
+      { value: "+12", label: "مشاريع تم تسليمها" },
       { value: "أفضل 10", label: "مهندسين على مستوى الجمهورية" },
       { value: "95%", label: "نسبة نجاح الطلاب" },
       { value: "+500", label: "مستخدم في بيئة تشغيل فعلية" },
@@ -245,6 +281,7 @@ export const content = {
           "إدارة دورة التطوير كاملة من جمع المتطلبات وحتى النشر",
           "تصميم تطبيقات قابلة للتوسع باستخدام React وNext.js وLaravel وDjango و.NET",
           "رضا كامل من العملاء في جميع المشاريع المُسلَّمة",
+          "توجيه المطورين المبتدئين في أفضل ممارسات الـ front-end والـ back-end",
         ],
       },
       {
@@ -280,7 +317,7 @@ export const content = {
         points: [
           "مهندسة معتمدة في المركز التكنولوجي",
           "تصميم وتقديم كورس برمجة بلغة بايثون بشكل عملي",
-          "توجيه المتعلمين من الأساسيات حتى حل المشكلات عمليًا",
+          "توجيه المتعلمين من الأساسيات حتى حل المشكلات عمليًا من خلال التمارين والمشاريع والملاحظات الشخصية",
         ],
       },
     ],
@@ -306,6 +343,13 @@ export const content = {
         date: "2025 — 2026",
         desc: "نظام منشور يستخدمه طلاب حقيقيون في مدارس WE، ويُنتج إحصائيات ونتائج مباشرة عبر أربعة نماذج تعليمية.",
         icon: "rocket",
+      },
+      {
+        title: "مهندسة معتمدة",
+        org: "المركز التكنولوجي",
+        date: "2026",
+        desc: "مهندسة معتمدة في المركز التكنولوجي، حيث أصمم وأقدّم كورس بايثون عملي — أوجّه فيه المتعلمين من الأساسيات حتى حل المشكلات عمليًا.",
+        icon: "award",
       },
             {
         title: "قيد التشغيل الفعلي — دوري المدرسة",
@@ -407,6 +451,34 @@ export const content = {
         mode: "dev",
         link: "https://github.com/Rahooba/Hotel-project",
       },
+      {
+        title: "نظام إدارة مدرسة",
+        stack: "React · Next.js",
+        status: "",
+        desc: "منصة متكاملة لإدارة المدرسة تشمل سجلات الطلاب والمقررات وسير العمل الإداري — بواجهة حديثة متجاوبة وبنية معمارية نظيفة قابلة للتوسع.",
+        mode: "dev",
+      },
+      {
+        title: "نظام ويب للمؤسسات",
+        stack: ".NET · Full Stack",
+        status: "",
+        desc: "تطبيق full-stack متكامل بنظام تسجيل دخول وعرض بيانات وتقارير — نال إشادة لنظافة الكود وقابليته للتوسع.",
+        mode: "dev",
+      },
+      {
+        title: "حل برمجي لشركة — REST APIs",
+        stack: "Django · REST APIs",
+        status: "",
+        desc: "عمليات CRUD كاملة وواجهات RESTful قوية تخدم أكثر من 500 مستخدم نشط بأداء موثوق.",
+        mode: "dev",
+      },
+      {
+        title: "متجر إلكتروني ونظام أخبار",
+        stack: "PHP · Full Stack",
+        status: "",
+        desc: "متجر إلكتروني آمن بكتالوج منتجات وتسجيل دخول وسلة مشتريات — مع نظام إدارة محتوى لسير العمل التحريري.",
+        mode: "dev",
+      },
     ],
     education: {
       degree:"بكالوريوس الحاسبات والمعلومات - قسم علوم الحاسب",
@@ -458,6 +530,12 @@ export const ui = {
       accessMentor: "MENTOR",
       getInTouch: "Get in touch",
       viewGithub: "View GitHub",
+      cards: {
+        devTitle: "I build products.",
+        devDesc: "Scalable full-stack apps with React, Next.js, Laravel & .NET.",
+        mentorTitle: "I build developers.",
+        mentorDesc: "Curricula, code reviews and republic-wide engineer trainings.",
+      },
       roleLabelDev: "Senior Full Stack Developer",
       roleLabelMentor: "Technical Mentor & Program Leader",
     },
@@ -473,13 +551,13 @@ export const ui = {
       devTitle: "Developer",
       mentorTitle: "Mentor",
     },
-    experience: { sectionTitle: "Experience timeline" },
+    experience: { sectionTitle: "Experience timeline", filterAll: "All", filterDev: "Developer", filterMentor: "Mentor" },
     achievements: {
       sectionTitlePrefix: "Achievements & ",
       sectionTitleHighlight: "Recognition",
       recognitionTag: "REPUBLIC-WIDE RECOGNITION",
     },
-    projects: { sectionTitle: "Selected work" },
+    projects: { sectionTitle: "Selected work", filterAll: "All", filterLive: "Live", featured: "Featured" },
     education: { title: "Education", certTitle: "Certifications" },
     contact: {
       heading: "Let's build something together",
@@ -489,7 +567,7 @@ export const ui = {
       linkedin: "LinkedIn",
     },
     footer: {
-      builtWith: "Built with React",
+    
       emailAria: "Email",
       githubAria: "GitHub",
       linkedinAria: "LinkedIn",
@@ -510,6 +588,12 @@ export const ui = {
       accessMentor: "مدرّبة",
       getInTouch: "تواصل معي",
       viewGithub: "عرض GitHub",
+      cards: {
+        devTitle: "أبني منتجات.",
+        devDesc: "تطبيقات full-stack قابلة للتوسع بـ React وNext.js وLaravel و.NET.",
+        mentorTitle: "أبني مبرمجين.",
+        mentorDesc: "مناهج، مراجعات أكواد، وتدريبات للمهندسين على مستوى الجمهورية.",
+      },
       roleLabelDev: "مطوّرة full-stack أول",
       roleLabelMentor: "مدرّبة تقنية وقائدة برامج",
     },
@@ -525,13 +609,13 @@ export const ui = {
       devTitle: "مطوّرة",
       mentorTitle: "مدرّبة",
     },
-    experience: { sectionTitle: "المسار المهني" },
+    experience: { sectionTitle: "المسار المهني", filterAll: "الكل", filterDev: "مطوّرة", filterMentor: "مدرّبة" },
     achievements: {
       sectionTitlePrefix: "الإنجازات و",
       sectionTitleHighlight: "التكريمات",
       recognitionTag: "تكريم على مستوى الجمهورية",
     },
-    projects: { sectionTitle: "أبرز المشاريع" },
+    projects: { sectionTitle: "أبرز المشاريع", filterAll: "الكل", filterLive: "منشور", featured: "مميّز" },
     education: { title: "المؤهل الدراسي", certTitle: "الشهادات" },
     contact: {
       heading: "لنبنِ شيئًا رائعًا معًا",
@@ -541,7 +625,7 @@ export const ui = {
       linkedin: "LinkedIn",
     },
     footer: {
-      builtWith: "تم البناء باستخدام React",
+     
       emailAria: "البريد الإلكتروني",
       githubAria: "GitHub",
       linkedinAria: "LinkedIn",

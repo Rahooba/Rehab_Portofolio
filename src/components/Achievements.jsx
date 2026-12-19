@@ -1,74 +1,71 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Trophy, Landmark, Rocket, TrendingUp, Sparkles } from "lucide-react";
+import { Trophy, Landmark, Rocket, TrendingUp, Sparkles, Award } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { content, ui } from "../data/content";
+import SpotlightCard from "./SpotlightCard";
+import SectionHeader from "./SectionHeader";
 import award from "../assets/award2.jpeg";
 
-const ICONS = {
-  trophy: Trophy,
-  landmark: Landmark,
-  rocket: Rocket,
-  trend: TrendingUp,
-};
+const ICONS = { trophy: Trophy, landmark: Landmark, rocket: Rocket, trend: TrendingUp, award: Award };
 
 function AchievementCard({ a, index, recognitionTag }) {
   const Icon = ICONS[a.icon] || Trophy;
 
   if (a.featured) {
     return (
-      <motion.div
-        initial={{ opacity: 0, y: 28, scale: 0.98 }}
+      <SpotlightCard
+        initial={{ opacity: 0, y: 30, scale: 0.98 }}
         whileInView={{ opacity: 1, y: 0, scale: 1 }}
-        viewport={{ once: true, amount: 0.3 }}
-        transition={{ duration: 0.55 }}
-        className="gold-ring relative sm:col-span-2 lg:col-span-2 rounded-2xl overflow-hidden bg-card"
-        style={{ boxShadow: "0 20px 50px rgba(184,134,11,0.18)" }}
+        viewport={{ once: true, amount: 0.25 }}
+        transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+        className="md:col-span-2 lg:col-span-3 !rounded-[36px]"
+        style={{
+          background: "linear-gradient(135deg, var(--color-gold-soft) 0%, var(--color-card) 60%)",
+          "--spot": "rgba(255,179,0,0.14)",
+        }}
       >
-        <div
-          className="absolute inset-0 opacity-90 dark:opacity-30"
-          style={{ background: "linear-gradient(135deg, var(--color-gold-soft) 0%, var(--color-card) 55%)" }}
-        />
-        <div className="relative p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-start sm:items-center">
-          <img src={award} alt="Top 10 Engineer Award — Nass Academy"
-                className="w-full sm:w-40 h-45 object-cover rounded-xl" />
-          <div className="flex-1">
-            <div className="flex items-center gap-2 mb-2">
-              <Sparkles size={14} style={{ color: "#B8860B" }} />
-              <span className="font-mono text-[11px] tracking-wide" style={{ color: "#B8860B" }}>
+        <div className="p-6 md:p-10 flex flex-col md:flex-row gap-8 items-center">
+          <motion.img
+            whileHover={{ rotate: -1.5, scale: 1.03 }}
+            src={award}
+            alt="Top 10 Engineer Award — Nass Academy"
+            className="w-full max-w-[16rem] md:w-60 aspect-[4/4.4] object-cover rounded-3xl shadow-2xl"
+          />
+          <div className="flex-1 text-center md:text-start">
+            <div className="flex items-center justify-center md:justify-start gap-2 mb-3 text-gold">
+              <Sparkles size={15} />
+              <span className="text-[12px] font-semibold uppercase tracking-wide">
                 {a.date} · {recognitionTag}
               </span>
             </div>
-            <h3 className="font-display font-semibold text-xl md:text-2xl mb-1">{a.title}</h3>
-            <p className="text-sm font-medium mb-2" style={{ color: "#B8860B" }}>{a.org}</p>
-            <p className="text-sm leading-relaxed text-inkSoft max-w-xl">{a.desc}</p>
+            <h3 className="font-display font-bold text-2xl md:text-4xl tracking-tight mb-2">{a.title}</h3>
+            <p className="font-semibold mb-4 text-gold">{a.org}</p>
+            <p className="text-[15px] md:text-base leading-relaxed text-inkSoft max-w-xl">{a.desc}</p>
           </div>
         </div>
-      </motion.div>
+      </SpotlightCard>
     );
   }
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 24 }}
+    <SpotlightCard
+      initial={{ opacity: 0, y: 26 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.45, delay: (index % 3) * 0.08 }}
-      whileHover={{ y: -4 }}
-      className="rounded-2xl p-6 bg-card flex flex-col"
-      style={{ border: "1px solid var(--color-line)" }}
+      viewport={{ once: true, amount: 0.25 }}
+      transition={{ duration: 0.5, delay: (index % 3) * 0.08, ease: [0.22, 1, 0.36, 1] }}
+      whileHover={{ y: -6 }}
+      className="p-6 md:p-7 flex flex-col"
+      style={{ "--spot": "rgba(255,179,0,0.14)" }}
     >
-      <div
-        className="w-11 h-11 rounded-xl flex items-center justify-center mb-4"
-        style={{ background: "var(--color-gold-soft)" }}
-      >
-        <Icon size={19} style={{ color: "#B8860B" }} />
+      <div className="w-12 h-12 rounded-2xl flex items-center justify-center mb-5 bg-goldSoft text-gold">
+        <Icon size={22} />
       </div>
-      <span className="font-mono text-[10px] text-inkSoft mb-1">{a.date}</span>
-      <h3 className="font-display font-semibold text-base mb-1">{a.title}</h3>
-      <p className="text-xs font-medium mb-2" style={{ color: "#B8860B" }}>{a.org}</p>
-      <p className="text-sm leading-relaxed text-inkSoft">{a.desc}</p>
-    </motion.div>
+      <span className="text-[12px] font-semibold text-inkSoft mb-1">{a.date}</span>
+      <h3 className="font-display font-semibold text-lg tracking-tight mb-1">{a.title}</h3>
+      <p className="text-[13px] font-semibold mb-3 text-gold">{a.org}</p>
+      <p className="text-[14px] leading-relaxed text-inkSoft">{a.desc}</p>
+    </SpotlightCard>
   );
 }
 
@@ -78,15 +75,12 @@ export default function Achievements() {
   const t = ui[lang];
 
   return (
-    <section id="achievements" className="px-6 md:px-12 py-14 max-w-6xl mx-auto relative">
-      <div className="flex items-center gap-3 mb-8">
-        <span className="font-mono text-xs text-inkSoft">03</span>
-        <h2 className="font-display font-semibold text-2xl">
-          {t.achievements.sectionTitlePrefix}
-          <span className="gradient-text bg-clip-text">{t.achievements.sectionTitleHighlight}</span>
-        </h2>
-      </div>
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+    <section id="achievements" className="px-5 sm:px-8 py-16 md:py-24 max-w-6xl mx-auto">
+      <SectionHeader eyebrow={t.nav.achievements}>
+        {t.achievements.sectionTitlePrefix}
+        <span className="gradient-text">{t.achievements.sectionTitleHighlight}</span>
+      </SectionHeader>
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
         {c.achievements.map((a, i) => (
           <AchievementCard key={a.title} a={a} index={i} recognitionTag={t.achievements.recognitionTag} />
         ))}
